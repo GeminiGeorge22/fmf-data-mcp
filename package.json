@@ -1,0 +1,35 @@
+{
+  "name": "fmf-data-mcp",
+  "version": "0.1.0",
+  "description": "MCP server with a free 50-shop fast-growing Etsy sample, FMF Tools pay-per-call x402 endpoints, and Publicrecords Apify Actors.",
+  "type": "module",
+  "bin": {
+    "fmf-data-mcp": "index.js"
+  },
+  "files": [
+    "index.js",
+    "data/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "etsy",
+    "etsy-data",
+    "x402",
+    "pay-per-call",
+    "apify",
+    "ai-agents"
+  ],
+  "author": "Publicrecords Data <etsypulse@agentmail.to>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GeminiGeorge22/fmf-data-mcp.git"
+  },
+  "homepage": "https://www.etsypulse.ca"
+}
