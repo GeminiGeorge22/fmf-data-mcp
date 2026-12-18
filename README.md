@@ -33,7 +33,7 @@ npx -y fmf-data-mcp
 | Product | Price | Link |
 |---|---|---|
 | Free 50-shop Etsy sample (bundled) | $0 | included |
-| Full fast-growing Etsy shops snapshot, 58,208 shops, CSV | **$19 one-time** | [Buy on Stripe](https://buy.stripe.com/cNi4gz3lacSIblhcR1bsc01) |
+| Full fast-growing Etsy shops snapshot, 58,208 shops, CSV | **$19 one-time** | [Buy on Stripe](https://buy.stripe.com/cNi4gz3lacSIblhcR1bsc01?client_reference_id=gh) |
 | Domain report (x402) | $0.00125 / call, Base USDC | https://mpp-domain.fmf-x402.workers.dev/mpp/domain/report |
 | Embeddings (x402) | $0.001 / call, Base USDC | https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings |
 | DNS lookup (x402) | $0.00125 / call, Base or Solana USDC | https://mpp-tools.fmf-x402.workers.dev/mpp/dns/lookup |
